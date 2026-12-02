@@ -1,9 +1,10 @@
 ---
-name: "🤖 New Agent Proposal"
+name: "\U0001F916 New Agent Proposal"
 about: Propose a new AI agent for the project
 title: "[NEW AGENT] "
-labels: new-agent
-assignees: ""
+labels: ''
+assignees: ''
+
 ---
 
 ## 🤖 New Agent Proposal

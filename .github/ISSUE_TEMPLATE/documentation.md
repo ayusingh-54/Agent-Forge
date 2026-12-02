@@ -1,9 +1,10 @@
 ---
-name: "📚 Documentation Request"
+name: "\U0001F4DA Documentation Request"
 about: Request documentation improvements
 title: "[DOCS] "
 labels: documentation
-assignees: ""
+assignees: ''
+
 ---
 
 ## 📚 Documentation Request
